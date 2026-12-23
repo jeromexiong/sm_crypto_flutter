@@ -21,7 +21,7 @@
 cd sm_crypto_flutter
 dart pub get
 dart analyze
-dart test        # 75 项，含与 sm-crypto-js 的互操作向量
+dart test        # 79 项，含与 sm-crypto-js 的互操作向量与共享 golden 向量
 dart run example/example.dart   # SM3 / SM4 / SM2 用法示例（可运行）
 ```
 

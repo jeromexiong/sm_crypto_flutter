@@ -16,7 +16,7 @@
 
 ```yaml
 dependencies:
-  sm_crypto_flutter: ^0.1.2
+  sm_crypto_flutter: ^0.1.3
 ```
 
 需要 Dart 3.7 或更高版本（Flutter 用户对应 Flutter 3.29+）。
@@ -168,7 +168,7 @@ dart run example/example.dart
 ```bash
 dart pub get
 dart analyze
-dart test                              # 75 项测试（含 js 向量互操作）
+dart test                              # 79 项测试（含 js 向量互操作与共享 golden 向量）
 dart pub publish --dry-run             # 发布前自检（文件清单 / pubspec / LICENSE）
 ```
 

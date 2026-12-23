@@ -1,3 +1,7 @@
+## 0.1.3
+
+* Add shared golden vector tests (`test/shared_golden_test.dart`) aligned with the Rust `sm-core` / Python `gmssl-fast` projects (SM2 decrypt/verify, SM3 `abc`, SM4 ECB block)
+
 ## 0.1.2
 
 * Fix code formatting so the package passes the pub.dev static analysis check
