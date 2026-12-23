@@ -13,7 +13,7 @@
 | [`sm_crypto_flutter/`](sm_crypto_flutter)  | 发布到 pub.dev 的纯 Dart 包，用法见其 [README](sm_crypto_flutter/README.md) |
 | `docs/plans/`                              | 设计文档（API 映射、关键决策、测试策略）                        |
 | `docs/publishing.md`                       | 发布手册（首版手动 + tag 触发自动发布）                         |
-| `.github/workflows/`                       | `ci.yml`（analyze / test / publish dry-run）、`publish.yml`（tag → pub.dev） |
+| `.github/workflows/`                       | `ci.yml`（analyze / test / publish dry-run）、`publish.yml`（tag → pub.dev）、`release.yml`（tag → GitHub Release） |
 
 ## 开发
 

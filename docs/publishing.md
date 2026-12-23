@@ -53,6 +53,11 @@ push tag 后 workflow：`verify-tag`（tag 必须在 main 上）→ `publish`
 （`dart-lang/setup-dart` 用 GitHub OIDC 换取 pub 凭据 → `dart pub publish --force`）。
 发布结果可在 https://github.com/jeromexiong/sm_crypto_flutter/actions 查看。
 
+同一个 tag 还会触发 `.github/workflows/release.yml` 自动创建 **GitHub Release**：
+正文取 `sm_crypto_flutter/CHANGELOG.md` 中该版本条目，并校验 `pubspec.yaml` 的
+`version` 与 tag 一致、tag 在 `main` 上；补发历史版本可用
+`gh workflow run release.yml -f tag=vX.Y.Z`。
+
 ## 发布前自检清单
 
 - [ ] `dart analyze` 与 `dart test` 全绿（CI 也会跑）
